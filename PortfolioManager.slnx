@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/ソリューション項目/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="Common/Common.csproj" Id="315a8b51-5367-440e-a317-a9149f95a3f0" />
+  <Project Path="DBAccess/DBAccess.csproj" Id="97aeabb0-f018-4814-87d5-c039503f7923" />
+  <Project Path="Loghelper/Loghelper.csproj" Id="9766533d-75a5-43f6-8f26-11e2d6dfd90b" />
+  <Project Path="PortfolioManager/PortfolioManager.csproj" />
+</Solution>

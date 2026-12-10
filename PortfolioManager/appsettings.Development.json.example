@@ -1,0 +1,9 @@
+{
+  "ConnectionStrings": {
+    "Server": "127.0.0.1",
+    "Port": "3306",
+    "UserID": "your_user",
+    "Password": "your_password",
+    "Database": "dev_portfolio_db"
+  }
+}
