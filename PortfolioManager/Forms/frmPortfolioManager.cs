@@ -253,7 +253,7 @@ namespace Forms.PortfolioManager
                 {
                     accountService.DeleteAccount(checkedDeleteAccountDtoList, dateTimeNow);
 
-                    MessageBox.Show(string.Format(MessageConstants.Info03, $"{deleteAccountCount.ToString()}個のアカウントを削除しました。"), MessageConstants.MsgBoxInfoTitle, MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    MessageBox.Show(string.Format(MessageConstants.Info04, $"{deleteAccountCount.ToString()}個のアカウント"), MessageConstants.MsgBoxInfoTitle, MessageBoxButtons.OK, MessageBoxIcon.Information);
                 }
                 else
                 {
