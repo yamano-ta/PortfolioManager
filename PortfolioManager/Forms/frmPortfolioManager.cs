@@ -157,7 +157,7 @@ namespace Forms.PortfolioManager
                 // アカウントが存在している場合
                 if (accountCheck)
                 {
-                    DialogResult result = MessageBox.Show("同じアカウントIDで既に登録されています。\n企業名・パスワードの情報を更新しますか？\n※削除済みのアカウントIDの場合はアカウントが復元します。", MessageConstants.MsgBoxInfoTitle, MessageBoxButtons.YesNo, MessageBoxIcon.Information);
+                    DialogResult result = MessageBox.Show("同じアカウントIDで既に登録されています。\n名前・パスワードの情報を更新しますか？\n※削除済みのアカウントIDの場合はアカウントが復元します。", MessageConstants.MsgBoxInfoTitle, MessageBoxButtons.YesNo, MessageBoxIcon.Information);
 
                     if (result == DialogResult.Yes)
                     {
